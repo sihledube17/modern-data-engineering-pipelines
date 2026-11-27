@@ -1,0 +1,10 @@
+{"event_id": "evt_1001", "user_id": "usr_42", "amount": 149.99, "currency": "usd", "status": "completed", "created_at": "2026-11-10T06:00:00Z", "items": [{"sku": "GPU-A100", "qty": 1}]}
+{"event_id": "evt_1002", "user_id": "usr_88", "amount": "$45.50", "currency": "EUR", "status": "completed", "created_at": "2026-11-10T06:05:12Z", "items": [{"sku": "SSD-2TB", "qty": 2}]}
+{"event_id": "evt_1003", "user_id": "", "amount": 99.00, "currency": "USD", "status": "pending", "created_at": "2026-11-10T06:10:00Z", "items": [{"sku": "RAM-64GB", "qty": 1}]}
+{"event_id": "evt_1004", "user_id": "usr_19", "amount": -25.00, "currency": "GBP", "status": "completed", "created_at": "2026-11-10T06:12:00Z", "items": [{"sku": "CABLE-CAT8", "qty": 5}]}
+{"event_id": "evt_1005", "user_id": "usr_77", "amount": "1200.00", "currency": "usd", "status": "refunded", "created_at": "2026-11-10T06:15:30Z", "items": [{"sku": "GPU-H100", "qty": 1}]}
+{"event_id": "evt_1006", "user_id": "usr_55", "amount": 30.00, "currency": "ZAR", "status": "shipped_maybe", "created_at": "2026-11-10T06:18:00Z", "items": [{"sku": "FAN-120MM", "qty": 3}]}
+{"event_id": "evt_1007", "user_id": "usr_42", "amount": 19.99, "currency": "ZAR", "status": "completed", "created_at": "2026-11-10T06:20:00Z", "items": []}
+{"event_id": "evt_1008", "user_id": "usr_91", "amount": "$1,250.75", "currency": "zar", "status": "pending", "created_at": "2026-11-10T06:25:00Z", "items": [{"sku": "RACK-4U", "qty": "2"}]}
+{"event_id": "evt_1009", "user_id": "usr_12", "amount": "free", "currency": "USD", "status": "completed", "created_at": "2026-11-10T06:30:00Z", "items": [{"sku": "STICKER", "qty": 1}]}
+{"event_id": "evt_1010", "user_id": "usr_33", "amount": 500.00, "currency": "EUR", "status": "completed", "created_at": "not-a-timestamp", "items": [{"sku": "CPU-EPYC", "qty": 1}]}
