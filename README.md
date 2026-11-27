@@ -10,7 +10,7 @@ A high-performance Python 3.12+ Data Engineering pipeline suite demonstrating **
 
 ---
 
-## 🏗️ Architecture & Pipeline Flow
+## Architecture & Pipeline Flow
 
 ```mermaid
 flowchart LR
@@ -22,7 +22,7 @@ flowchart LR
 
 ---
 
-## 🚀 Key Engineering Features
+## Key Engineering Features
 
 1. **Boundary Data Contracts & Dead-Letter Queue (DLQ) Routing (`module_01_contracts.py`):**
    - Prevents single corrupted JSONL records from crashing multi-million-row batch jobs or silently polluting downstream financial tables.
@@ -36,7 +36,7 @@ flowchart LR
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 ├── data/
@@ -56,7 +56,7 @@ flowchart LR
 
 ---
 
-## 🧪 Running Tests
+## Running Tests
 
 ```bash
 uv run pytest
